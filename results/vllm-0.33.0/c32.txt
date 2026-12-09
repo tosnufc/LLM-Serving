@@ -1,0 +1,25 @@
+============ Serving Benchmark Result ============
+Successful requests:                     128
+Failed requests:                         0
+Maximum request concurrency:             32
+Benchmark duration (s):                  46.97
+Total input tokens:                      65536
+Total generated tokens:                  32768
+Request throughput (req/s):              2.73
+Output token throughput (tok/s):         697.67
+Peak output token throughput (tok/s):    928.00
+Peak concurrent requests:                64.00
+Total token throughput (tok/s):          2093.00
+---------------Time to First Token----------------
+Mean TTFT (ms):                          1119.22
+Median TTFT (ms):                        1361.61
+P99 TTFT (ms):                           2830.61
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          41.54
+Median TPOT (ms):                        43.12
+P99 TPOT (ms):                           48.96
+---------------Inter-token Latency----------------
+Mean ITL (ms):                           41.54
+Median ITL (ms):                         35.58
+P99 ITL (ms):                            468.78
+==================================================
